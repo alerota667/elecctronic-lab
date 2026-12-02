@@ -1,0 +1,6 @@
+{
+  "name": "ELECTRO LAB",
+  "description": "Professional interactive electrical and electronics circuit simulator with Modified Nodal Analysis, transient and AC waveform analysis, live current visualization, and guided learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
